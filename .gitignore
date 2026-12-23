@@ -1,0 +1,27 @@
+# dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel project link
+.vercel/
+
+# local tooling and design-review working files
+.claude/
+.impeccable/
+PRODUCT.md
+
+# logs, OS and editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
